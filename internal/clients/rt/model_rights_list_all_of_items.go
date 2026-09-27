@@ -8,7 +8,7 @@ package rt
 // inherited half in the parent, and a struct built from `vars` alone would
 // silently drop `ref` and `_url` from every hyperlink.
 type RightsListAllOfItems struct {
-	Right string         `json:"Right,omitempty"`
-	Group GroupReference `json:"Group,omitempty"`
-	User  UserReference  `json:"User,omitempty"`
+	Right string             `json:"Right,omitempty"`
+	Group PrincipalReference `json:"Group,omitempty"`
+	User  PrincipalReference `json:"User,omitempty"`
 }

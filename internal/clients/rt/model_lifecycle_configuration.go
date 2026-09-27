@@ -8,13 +8,13 @@ package rt
 // inherited half in the parent, and a struct built from `vars` alone would
 // silently drop `ref` and `_url` from every hyperlink.
 type LifecycleConfiguration struct {
-	Type        string                   `json:"type,omitempty"`
-	Initial     []string                 `json:"initial,omitempty"`
-	Active      []string                 `json:"active,omitempty"`
-	Inactive    []string                 `json:"inactive,omitempty"`
-	Defaults    map[string]string        `json:"defaults,omitempty"`
-	Transitions map[string][]string      `json:"transitions,omitempty"`
-	Rights      map[string]string        `json:"rights,omitempty"`
-	Actions     []map[string]interface{} `json:"actions,omitempty"`
-	Colors      map[string]string        `json:"colors,omitempty"`
+	Type        string                               `json:"type,omitempty"`
+	Initial     []string                             `json:"initial,omitempty"`
+	Active      []string                             `json:"active,omitempty"`
+	Inactive    []string                             `json:"inactive,omitempty"`
+	Defaults    map[string]string                    `json:"defaults,omitempty"`
+	Transitions map[string][]string                  `json:"transitions,omitempty"`
+	Rights      map[string]string                    `json:"rights,omitempty"`
+	Actions     []LifecycleConfigurationActionsInner `json:"actions,omitempty"`
+	Colors      map[string]string                    `json:"colors,omitempty"`
 }
